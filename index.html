@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Balla Dopa Café — café guinéen, achat, transformation et commercialisation.">
+  <title>Balla Dopa Café — Le goût du café guinéen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#accueil">
+        <span class="brand-icon">☕</span>
+        <span>BALLA DOPA <b>CAFÉ</b></span>
+      </a>
+      <button class="menu-btn" aria-label="Ouvrir le menu">☰</button>
+      <nav id="main-nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#produits">Produits</a>
+        <a href="#processus">Processus</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">☕ Café guinéen • Qualité • Authenticité</span>
+          <h1>Le goût du <span>café guinéen</span></h1>
+          <p>Nous achetons, transformons et commercialisons du café issu de producteurs locaux, avec une ambition : valoriser le savoir-faire guinéen.</p>
+          <div class="actions">
+            <a class="btn primary" href="#produits">Découvrir nos produits</a>
+            <a class="btn secondary" href="#contact">Nous contacter</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="coffee-cup">☕</div>
+          <h3>Balla Dopa Café</h3>
+          <p>De la production locale à votre tasse.</p>
+          <div class="stats">
+            <div><strong>🇬🇳</strong><small>Origine Guinée</small></div>
+            <div><strong>🌱</strong><small>Producteurs locaux</small></div>
+            <div><strong>📦</strong><small>Transformation</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apropos" class="section">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">Notre projet</span>
+          <h2>Valoriser le café guinéen</h2>
+          <p>Balla Dopa Café est un projet dédié à l’achat du café auprès des producteurs, sa transformation et sa commercialisation sur le marché guinéen, avec une perspective de développement vers l’international.</p>
+          <div class="info-box">
+            <strong>Objectif</strong>
+            <p>Améliorer les revenus des producteurs et créer une activité économique durable autour du café.</p>
+          </div>
+        </div>
+        <div class="feature-list">
+          <div><span>🌱</span><div><h3>Achat local</h3><p>Nous travaillons avec des producteurs de café.</p></div></div>
+          <div><span>⚙️</span><div><h3>Transformation</h3><p>Tri, torréfaction et mouture selon le produit.</p></div></div>
+          <div><span>🛍️</span><div><h3>Commercialisation</h3><p>Des produits adaptés aux particuliers et professionnels.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produits" class="section light">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Notre boutique</span><h2>Nos produits</h2></div>
+          <span class="badge">Commande en ligne</span>
+        </div>
+        <div class="products">
+          <article class="product">
+            <div class="product-img green">🌿</div>
+            <h3>Café vert</h3><p>Café brut sélectionné auprès des producteurs.</p>
+            <strong>Sur demande</strong>
+            <button onclick="commander('Café vert')">Commander</button>
+          </article>
+          <article class="product">
+            <div class="product-img brown">☕</div>
+            <h3>Café torréfié</h3><p>Grains torréfiés pour une tasse riche et aromatique.</p>
+            <strong>Sur demande</strong>
+            <button onclick="commander('Café torréfié')">Commander</button>
+          </article>
+          <article class="product">
+            <div class="product-img cream">🫘</div>
+            <h3>Café moulu</h3><p>Café moulu, prêt à préparer à la maison ou au bureau.</p>
+            <strong>Sur demande</strong>
+            <button onclick="commander('Café moulu')">Commander</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="processus" class="section">
+      <div class="container">
+        <span class="eyebrow">Notre fonctionnement</span>
+        <h2>Du producteur à votre tasse</h2>
+        <div class="process">
+          <div><span>01</span><h3>Producteur</h3><p>Identification et achat auprès des producteurs.</p></div>
+          <div><span>02</span><h3>Collecte</h3><p>Réception, pesée et contrôle du café.</p></div>
+          <div><span>03</span><h3>Transformation</h3><p>Torréfaction et mouture selon la gamme.</p></div>
+          <div><span>04</span><h3>Emballage</h3><p>Conditionnement et préparation des commandes.</p></div>
+          <div><span>05</span><h3>Vente</h3><p>Commercialisation et livraison aux clients.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Vous voulez commander du café ?</h2>
+        <p>Contactez Balla Dopa Café pour connaître les produits et les disponibilités.</p>
+        <a class="btn primary" href="#contact">Passer une commande</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container two-col contact">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h2>Parlons café ☕</h2>
+          <p>Pour une commande, un partenariat ou une demande d'information, contactez-nous.</p>
+          <div class="contact-lines">
+            <p>📱 <b>WhatsApp :</b> numéro à ajouter</p>
+            <p>✉️ <b>Email :</b> contact à ajouter</p>
+            <p>📍 <b>Guinée</b></p>
+          </div>
+        </div>
+        <form onsubmit="envoyerMessage(event)">
+          <input id="nom" type="text" placeholder="Votre nom" required>
+          <input id="telephone" type="tel" placeholder="Téléphone" required>
+          <textarea id="message" rows="5" placeholder="Votre message" required></textarea>
+          <button class="btn primary" type="submit">Envoyer la demande</button>
+          <small id="form-status"></small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer">
+      <div><b>BALLA DOPA CAFÉ</b><p>Le goût du café guinéen.</p></div>
+      <p>© 2026 Balla Dopa Café — Tous droits réservés.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
