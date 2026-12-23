@@ -1,154 +1,143 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Balla Dopa Café — café guinéen, achat, transformation et commercialisation.">
-  <title>Balla Dopa Café — Le goût du café guinéen</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDG SA | Filière café guinéen & Recrutement</title>
+<meta name="description" content="BDG SA : achat auprès des producteurs, collecte, traitement, transformation, torréfaction, conditionnement et commercialisation du café guinéen.">
+<style>
+:root{--green:#075b28;--dark:#043d1b;--gold:#f4b400;--cream:#f4f7f1;--brown:#654321}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:#26342a;line-height:1.55}
+.top{background:var(--dark);color:white;padding:9px 16px;text-align:center;font-size:14px}
+header{background:white;border-bottom:3px solid var(--gold);padding:16px}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-size:32px;font-weight:900;color:var(--green);letter-spacing:1px}.brand small{display:block;font-size:12px;color:var(--brown);letter-spacing:0;font-weight:600}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--dark);font-weight:bold;text-decoration:none}
+.hero{background:linear-gradient(120deg,#063b1b,#0a7132);color:white;padding:55px 18px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,50px);line-height:1.15;margin:0 0 18px}
+.hero p{max-width:800px;margin:0 auto 24px;font-size:18px}
+.btn{display:inline-block;background:var(--gold);color:#1c2b1e;padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:bold}
+main{max-width:1100px;margin:26px auto;padding:0 14px}
+section{margin:28px 0}.heading{text-align:center;color:var(--green);font-size:30px;margin-bottom:10px}
+.lead{text-align:center;max-width:850px;margin:0 auto 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:white;border-radius:12px;padding:20px;box-shadow:0 3px 12px #00000010;border-top:4px solid var(--green)}
+.card h3{color:var(--green);margin-top:0}
+.recruit{background:var(--dark);color:white;border-radius:14px;padding:25px}
+.recruit h2{font-size:30px;margin-top:0}.recruit a{background:var(--gold);color:#172b1d;padding:12px 18px;border-radius:8px;font-weight:bold;text-decoration:none;display:inline-block}
+form{background:white;border-radius:14px;padding:22px;box-shadow:0 3px 14px #0001}
+label{display:block;font-weight:bold;margin:15px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5cb;border-radius:8px;font:inherit;background:white}
+small{display:block;color:#58645b;margin-top:5px}
+button{width:100%;margin-top:22px;padding:15px;background:var(--green);color:white;border:0;border-radius:9px;font-size:18px;font-weight:bold}
+.note{background:#fff7dc;border-left:5px solid var(--gold);padding:12px;border-radius:6px}
+footer{background:var(--dark);color:white;text-align:center;padding:24px;margin-top:35px}
+</style>
 </head>
 <body>
-  <header class="header">
-    <div class="container nav">
-      <a class="brand" href="#accueil">
-        <span class="brand-icon">☕</span>
-        <span>BALLA DOPA <b>CAFÉ</b></span>
-      </a>
-      <button class="menu-btn" aria-label="Ouvrir le menu">☰</button>
-      <nav id="main-nav">
-        <a href="#accueil">Accueil</a>
-        <a href="#apropos">À propos</a>
-        <a href="#produits">Produits</a>
-        <a href="#processus">Processus</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+<div class="top">BDG SA · Beyla, Guinée · +224 611 985 346 · barredopavogui2@gmail.com</div>
+<header><div class="nav">
+<div class="brand">BDG SA<small>CAFÉ GUINÉEN · QUALITÉ · EMPLOI · DÉVELOPPEMENT</small></div>
+<nav><a href="#accueil">Accueil</a><a href="#entreprise">Notre entreprise</a><a href="#filiere">Filière café</a><a href="#engagements">Nos engagements</a><a href="#recrutement">Recrutement</a><a href="#contact">Contact</a></nav>
+</div></header>
+<section class="hero" id="accueil">
+<h1>Valoriser le café guinéen,<br>de la production au marché</h1>
+<p>BDG SA est une entreprise dédiée à l’achat du café auprès des producteurs, à sa collecte, son traitement, sa transformation, son conditionnement et sa commercialisation.</p>
+<a class="btn" href="#filiere">Découvrir nos activités</a>
+</section>
+<main>
+<section id="entreprise">
+<h2 class="heading">À propos de BDG SA</h2>
+<p class="lead">Notre ambition est de contribuer au développement de la filière café en Guinée, de valoriser le travail des producteurs locaux, de promouvoir la qualité et de créer des opportunités économiques et des emplois durables.</p>
+</section>
+<section id="filiere">
+<h2 class="heading">Nos activités dans la filière café</h2>
+<p class="lead">BDG SA intervient dans les différentes étapes de valorisation du café, de l’approvisionnement jusqu’à la commercialisation.</p>
+<div class="cards">
+<div class="card"><h3>Achat & collecte</h3><p>Approvisionnement en café auprès des producteurs et collecte des récoltes.</p></div>
+<div class="card"><h3>Tri & traitement</h3><p>Tri, nettoyage et préparation des grains en vue d’une qualité maîtrisée.</p></div>
+<div class="card"><h3>Transformation</h3><p>Transformation et torréfaction selon les besoins des produits et des marchés.</p></div>
+<div class="card"><h3>Conditionnement</h3><p>Emballage et préparation des produits pour leur conservation et leur distribution.</p></div>
+<div class="card"><h3>Commercialisation</h3><p>Promotion et vente du café guinéen auprès des clients et partenaires.</p></div>
+</div>
+</section>
+<section id="engagements">
+<h2 class="heading">Nos engagements</h2>
+<div class="cards">
+<div class="card"><h3>Qualité</h3><p>Valoriser un café soigneusement sélectionné et préparé.</p></div>
+<div class="card"><h3>Producteurs</h3><p>Développer des relations durables avec les acteurs locaux de la filière.</p></div>
+<div class="card"><h3>Emploi</h3><p>Contribuer à la création d’opportunités professionnelles en Guinée.</p></div>
+<div class="card"><h3>Développement</h3><p>Participer à la valorisation du savoir-faire et des ressources locales.</p></div>
+</div>
+</section>
+<section id="recrutement" class="recruit">
+<h2>Recrutement BDG SA</h2><p>Vous souhaitez rejoindre notre équipe ? Déposez votre candidature et joignez les documents demandés ci-dessous.</p>
+<a href="#formulaire">Postuler en ligne</a>
+</section>
+<section id="formulaire">
+<h2 class="heading">Formulaire de candidature</h2>
+<p class="lead">Veuillez remplir les champs obligatoires et joindre votre dossier.</p>
+<div class="note"><strong>Note technique :</strong> le formulaire est configuré pour un service de réception externe. Après publication, il faudra vérifier l’activation et le bon fonctionnement de la réception des fichiers avant de partager le lien aux candidats.</div>
+<form action="https://formsubmit.co/barredopavogui2@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="Nouvelle candidature — BDG SA">
+<input type="hidden" name="_template" value="table">
+<label>Nom et prénom *</label><input name="Nom et prénom" required>
+<label>Téléphone / WhatsApp *</label><input name="Téléphone" type="tel" required>
+<label>Email du candidat</label><input name="Email candidat" type="email">
+<label>Ville ou préfecture de résidence *</label><input name="Résidence" required>
+<label>Poste souhaité ou référence de l’offre *</label><input name="Poste demandé" required>
+<label>Expérience et compétences</label><textarea name="Expérience" rows="4"></textarea>
+<label>CV (PDF) *</label><input name="CV" type="file" accept=".pdf,application/pdf" required>
+<label>Diplôme ou attestation (PDF)</label><input name="Diplôme" type="file" accept=".pdf,application/pdf">
+<label>Pièce d’identité (PDF ou image)</label><input name="Pièce identité" type="file" accept=".pdf,image/*">
+<label>Autres documents (PDF)</label><input name="Autres documents" type="file" accept=".pdf,application/pdf">
+<label>Message au recruteur</label><textarea name="Message" rows="3"></textarea>
+<label style="font-weight:normal"><input type="checkbox" name="Consentement" value="J’accepte" required style="width:auto"> J’accepte que BDG SA utilise mes informations et documents pour traiter ma candidature. *</label>
+<button type="submit">Envoyer ma candidature</button>
+</form>
+</section>
+<section id="contact"><h2 class="heading">Contact</h2><p class="lead">BDG SA · Beyla, Guinée<br>Téléphone / WhatsApp : +224 611 985 346<br>Email : barredopavogui2@gmail.com</p></section>
+</main>
+<footer>© 2026 BDG SA · Filière café guinéen · Qualité, emploi et développement</footer>
 
-  <main>
-    <section id="accueil" class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">☕ Café guinéen • Qualité • Authenticité</span>
-          <h1>Le goût du <span>café guinéen</span></h1>
-          <p>Nous achetons, transformons et commercialisons du café issu de producteurs locaux, avec une ambition : valoriser le savoir-faire guinéen.</p>
-          <div class="actions">
-            <a class="btn primary" href="#produits">Découvrir nos produits</a>
-            <a class="btn secondary" href="#contact">Nous contacter</a>
-          </div>
-        </div>
-        <div class="hero-card">
-          <div class="coffee-cup">☕</div>
-          <h3>Balla Dopa Café</h3>
-          <p>De la production locale à votre tasse.</p>
-          <div class="stats">
-            <div><strong>🇬🇳</strong><small>Origine Guinée</small></div>
-            <div><strong>🌱</strong><small>Producteurs locaux</small></div>
-            <div><strong>📦</strong><small>Transformation</small></div>
-          </div>
-        </div>
-      </div>
-    </section>
+<!-- Assistant IA BDG SA : interface de chat. Le serveur /api/chat doit être configuré pour appeler un modèle IA avec une clé API protégée. -->
+<style>
+#bdg-chat-launch{position:fixed;right:18px;bottom:18px;z-index:9999;background:#f4b400;color:#15351e;border:0;border-radius:50px;padding:15px 20px;font-weight:bold;font-size:16px;box-shadow:0 4px 16px #0003;cursor:pointer}
+#bdg-chat-panel{display:none;position:fixed;right:16px;bottom:82px;width:min(360px,calc(100vw - 32px));height:470px;max-height:70vh;z-index:9999;background:#fff;border-radius:14px;box-shadow:0 8px 28px #0004;overflow:hidden;border:1px solid #d6e1d6}
+#bdg-chat-head{background:#075b28;color:white;padding:14px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}
+#bdg-chat-log{height:calc(100% - 115px);overflow-y:auto;padding:12px;background:#f5f8f2}
+.bdg-msg{padding:10px 12px;border-radius:10px;margin:8px 0;max-width:90%;white-space:pre-wrap;font-size:14px}
+.bdg-bot{background:white;border:1px solid #dce5dc;margin-right:auto}
+.bdg-user{background:#075b28;color:white;margin-left:auto}
+#bdg-chat-form{display:flex;gap:6px;padding:10px;border-top:1px solid #ddd}
+#bdg-chat-input{min-width:0;flex:1;padding:10px;border:1px solid #ccc;border-radius:8px}
+#bdg-chat-form button{width:auto;margin:0;padding:10px 13px;font-size:14px}
+</style>
+<button id="bdg-chat-launch" type="button" aria-label="Discuter avec l’assistant BDG SA">💬 Assistant BDG SA</button>
+<div id="bdg-chat-panel" role="dialog" aria-label="Assistant virtuel BDG SA">
+  <div id="bdg-chat-head"><span>Assistant virtuel BDG SA</span><button id="bdg-chat-close" type="button" style="width:auto;margin:0;background:transparent;color:white;padding:0 5px">✕</button></div>
+  <div id="bdg-chat-log"><div class="bdg-msg bdg-bot">Bonjour ! Je suis l’assistant virtuel BDG SA. Je peux vous renseigner sur notre activité café et vous aider à trouver le formulaire de candidature. Que souhaitez-vous savoir ?</div></div>
+  <form id="bdg-chat-form"><input id="bdg-chat-input" placeholder="Écrivez votre question…" autocomplete="off" required><button type="submit">Envoyer</button></form>
+</div>
+<script>
+(function(){
+ const panel=document.getElementById('bdg-chat-panel'), launch=document.getElementById('bdg-chat-launch'), close=document.getElementById('bdg-chat-close'), log=document.getElementById('bdg-chat-log'), form=document.getElementById('bdg-chat-form'), input=document.getElementById('bdg-chat-input');
+ launch.onclick=()=>{panel.style.display='block';launch.style.display='none';input.focus()};
+ close.onclick=()=>{panel.style.display='none';launch.style.display='block'};
+ function add(text,who){const div=document.createElement('div');div.className='bdg-msg '+(who==='user'?'bdg-user':'bdg-bot');div.textContent=text;log.appendChild(div);log.scrollTop=log.scrollHeight;return div;}
+ form.addEventListener('submit',async function(e){
+   e.preventDefault();const question=input.value.trim();if(!question)return;add(question,'user');input.value='';
+   const wait=add('Je recherche une réponse…','bot');
+   try{
+     const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:question})});
+     if(!response.ok)throw new Error('Service IA non configuré');
+     const data=await response.json();wait.textContent=data.reply||'Je n’ai pas reçu de réponse.';
+   }catch(err){
+     wait.textContent='Merci pour votre question. Le service IA complet doit encore être connecté par BDG SA. Vous pouvez consulter les informations du site ou écrire à barredopavogui2@gmail.com. Pour postuler, utilisez le formulaire « Recrutement ».';
+   }
+ });
+})();
+</script>
 
-    <section id="apropos" class="section">
-      <div class="container two-col">
-        <div>
-          <span class="eyebrow">Notre projet</span>
-          <h2>Valoriser le café guinéen</h2>
-          <p>Balla Dopa Café est un projet dédié à l’achat du café auprès des producteurs, sa transformation et sa commercialisation sur le marché guinéen, avec une perspective de développement vers l’international.</p>
-          <div class="info-box">
-            <strong>Objectif</strong>
-            <p>Améliorer les revenus des producteurs et créer une activité économique durable autour du café.</p>
-          </div>
-        </div>
-        <div class="feature-list">
-          <div><span>🌱</span><div><h3>Achat local</h3><p>Nous travaillons avec des producteurs de café.</p></div></div>
-          <div><span>⚙️</span><div><h3>Transformation</h3><p>Tri, torréfaction et mouture selon le produit.</p></div></div>
-          <div><span>🛍️</span><div><h3>Commercialisation</h3><p>Des produits adaptés aux particuliers et professionnels.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="produits" class="section light">
-      <div class="container">
-        <div class="section-head">
-          <div><span class="eyebrow">Notre boutique</span><h2>Nos produits</h2></div>
-          <span class="badge">Commande en ligne</span>
-        </div>
-        <div class="products">
-          <article class="product">
-            <div class="product-img green">🌿</div>
-            <h3>Café vert</h3><p>Café brut sélectionné auprès des producteurs.</p>
-            <strong>Sur demande</strong>
-            <button onclick="commander('Café vert')">Commander</button>
-          </article>
-          <article class="product">
-            <div class="product-img brown">☕</div>
-            <h3>Café torréfié</h3><p>Grains torréfiés pour une tasse riche et aromatique.</p>
-            <strong>Sur demande</strong>
-            <button onclick="commander('Café torréfié')">Commander</button>
-          </article>
-          <article class="product">
-            <div class="product-img cream">🫘</div>
-            <h3>Café moulu</h3><p>Café moulu, prêt à préparer à la maison ou au bureau.</p>
-            <strong>Sur demande</strong>
-            <button onclick="commander('Café moulu')">Commander</button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="processus" class="section">
-      <div class="container">
-        <span class="eyebrow">Notre fonctionnement</span>
-        <h2>Du producteur à votre tasse</h2>
-        <div class="process">
-          <div><span>01</span><h3>Producteur</h3><p>Identification et achat auprès des producteurs.</p></div>
-          <div><span>02</span><h3>Collecte</h3><p>Réception, pesée et contrôle du café.</p></div>
-          <div><span>03</span><h3>Transformation</h3><p>Torréfaction et mouture selon la gamme.</p></div>
-          <div><span>04</span><h3>Emballage</h3><p>Conditionnement et préparation des commandes.</p></div>
-          <div><span>05</span><h3>Vente</h3><p>Commercialisation et livraison aux clients.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="container">
-        <h2>Vous voulez commander du café ?</h2>
-        <p>Contactez Balla Dopa Café pour connaître les produits et les disponibilités.</p>
-        <a class="btn primary" href="#contact">Passer une commande</a>
-      </div>
-    </section>
-
-    <section id="contact" class="section">
-      <div class="container two-col contact">
-        <div>
-          <span class="eyebrow">Contact</span>
-          <h2>Parlons café ☕</h2>
-          <p>Pour une commande, un partenariat ou une demande d'information, contactez-nous.</p>
-          <div class="contact-lines">
-            <p>📱 <b>WhatsApp :</b> numéro à ajouter</p>
-            <p>✉️ <b>Email :</b> contact à ajouter</p>
-            <p>📍 <b>Guinée</b></p>
-          </div>
-        </div>
-        <form onsubmit="envoyerMessage(event)">
-          <input id="nom" type="text" placeholder="Votre nom" required>
-          <input id="telephone" type="tel" placeholder="Téléphone" required>
-          <textarea id="message" rows="5" placeholder="Votre message" required></textarea>
-          <button class="btn primary" type="submit">Envoyer la demande</button>
-          <small id="form-status"></small>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer">
-      <div><b>BALLA DOPA CAFÉ</b><p>Le goût du café guinéen.</p></div>
-      <p>© 2026 Balla Dopa Café — Tous droits réservés.</p>
-    </div>
-  </footer>
-  <script src="script.js"></script>
 </body>
 </html>
